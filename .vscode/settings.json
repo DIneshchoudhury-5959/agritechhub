@@ -1,0 +1,5 @@
+{
+    "javascript.referencesCodeLens.enabled": false,
+    "merge-conflict.codeLens.enabled": true,
+    "git.ignoreLimitWarning": true
+}
